@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Undangan</title>
+
+  <!-- Favicon -->
+  <link rel="icon" href="https://res.cloudinary.com/do3jvxebp/image/upload/v1770296394/logo-pspt_pdvdab.png">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<style>
+@font-face {
+  font-family: 'Transcity';
+  src: url('/assets/fonts/Transcity.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* pakai untuk judul */
+.font-transcity {
+  font-family: 'Transcity', cursive;
+  font-size: 52px;
+  color: #d4af37;
+  letter-spacing: 3px;
+}
+
+/* =========================
+   DIVIDER (GARIS PEMISAH)
+========================= */
+.divider {
+  border: none;
+  height: 1px;
+  margin: 25px auto;
+  width: 80%;
+
+  background: linear-gradient(
+    to right,
+    transparent,
+    rgba(212,175,55,0.5),
+    transparent
+  );
+}
+/* SCROLL UCAPAN */
+.ucapan-scroll {
+  max-height: 350px;
+  overflow-y: auto;
+}
+
+/* optional: biar scrollbar halus */
+.ucapan-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.ucapan-scroll::-webkit-scrollbar-thumb {
+  background: rgba(212,175,55,0.5);
+  border-radius: 10px;
+}
+
+.ucapan-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* =========================
+   CREDIT / DESIGN BY
+========================= */
+.credit {
+  margin-top: 25px;
+  text-align: center;
+  opacity: 0.7;
+  font-size: 13px;
+  line-height: 1.6;
+}
+/* khusus section penutup biar jadi atas-bawah */
+.section {
+  flex-direction: column;
+}
+</style>
+
+<body>
+
+<!-- AUDIO -->
+<audio id="music" loop autoplay>
+  <source src="assets/audio/music.mp3" type="audio/mp3">
+</audio>
+
+<!-- =========================
+     LAYOUT WRAPPER
+========================= -->
+<div class="layout">
+
+  <!-- =========================
+       LEFT COVER
+  ========================= -->
+  <div class="cover">
+    <div class="cover-overlay text-center">
+      <h5>The Wedding Of</h5>
+      <h1 class="nama">Lutfi & Kuncoro</h1>
+      <p>07 April 2026</p>
+    </div>
+  </div>
+
+  <!-- =========================
+       RIGHT CONTENT
+  ========================= -->
+  <div class="content">
+
+    <!-- HERO -->
+<section class="section">
+  <div class="frame-box text-center">
+  <h5 class="mb-2">The Wedding Of</h5><br/>
+  <img id="fotoWanita" class="couple-img right" src="" alt="Wanita"><br/>
+  <h1 class="font-transcity">Lutfi Windiari</h1>
+  <p>Puteri Pertama Bpk Zaenal Mustofa dan Ibu Watinem
+<br/>Grumbul Semut, RT 01 RW 01 Nusawangkal,  Nusawungu, Cilacap</p>
+<h5 class="font-transcity">&</h5><br/>
+<img id="fotoPria" class="couple-img left" src="" alt="Pria"><br/>
+<h1 class="font-transcity">Nasib Kuncoro</h1>
+  <p>Putera ketiga Ibu Sutarti dan alm. Bpk Masiman Siswosuyono
+<br/>Jalan Salak RT 05 RW 01 Desa Wlahar, Adipala, Cilacap</p>
+
+    <!-- FOTO COUPLE 
+	
+    <div class="couple-wrap">
+      <img id="fotoPria" class="couple-img left" src="" alt="Pria">
+      <img id="fotoWanita" class="couple-img right" src="" alt="Wanita">
+    </div>
+
+    
+    <h1 id="namaCouple" class="nama mb-3">-</h1> -->
+
+  </div>
+</section>
+
+    <!-- SAVE DATE -->
+    <section class="section">
+      <div class="frame-box text-center">
+        <h2 class="mb-3">Save The Date</h2>
+
+        <div id="countdown" class="countdown-box">
+          <div>
+            <span id="days">0</span>
+            <small>Hari</small>
+          </div>
+          <div>
+            <span id="hours">0</span>
+            <small>Jam</small>
+          </div>
+          <div>
+            <span id="minutes">0</span>
+            <small>Menit</small>
+          </div>
+          <div>
+            <span id="seconds">0</span>
+            <small>Detik</small>
+          </div>
+        </div><br/>
+
+      
+	  <P>"Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang. Sungguh, pada yang demikian itu benar-benar terdapat tanda-tanda (kebesaran Allah) bagi kaum yang berpikir."<br/>
+- QS. Ar-Rum : 21 -</p>
+</div>
+    </section>
+
+    <!-- AKAD + RESEPSI (GABUNG) -->
+<section class="section">
+  <div class="frame-box text-center">
+
+    <p>
+      Dengan memohon rahmat dan ridho Allah SWT, kami mengundang
+      Bapak/Ibu/Saudara/i untuk menghadiri acara pernikahan kami:
+    </p>
+
+    <!-- AKAD -->
+    <h3>Akad Nikah</h3>
+    <p>
+      07 April 2026<br>
+      08.00 WIB
+    </p>
+
+    <!-- garis pemisah -->
+    <hr class="divider">
+
+    <!-- RESEPSI -->
+    <h3>Resepsi</h3>
+    <p>
+      07 April 2026<br>
+      10.00 WIB
+    </p>
+
+    <!-- garis pemisah -->
+    <hr class="divider">
+
+    <!-- LOKASI -->
+    <p class="alamat"></p>
+
+    <a class="btn btn-light btn-maps mt-2" target="_blank">
+      📍 Lihat Lokasi
+    </a>
+
+    <div class="mt-3">
+      <img src="https://res.cloudinary.com/do3jvxebp/image/upload/v1774507487/barcodelutfi_fpxp46.jpg" class="barcode">
+    </div>
+
+  </div>
+</section>
+
+    <!-- GALLERY -->
+    <section class="section">
+      <div class="frame-box text-center">
+        <h2>Gallery</h2>
+        <div id="gallery" class="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- UCAPAN -->
+<section class="section">
+  <div class="frame-box text-center">
+    <h2>Ucapan</h2>
+
+    <input id="nama" class="form-control mb-2 text-center" placeholder="Nama">
+    <textarea id="pesan" class="form-control mb-2 text-center" placeholder="Ucapan"></textarea>
+
+    <button onclick="kirimUcapan()" class="btn btn-light w-100">
+      Kirim
+    </button>
+
+    <!-- tambah class di sini -->
+    <div id="listUcapan" class="mt-3 ucapan-scroll"></div>
+  </div>
+</section>
+
+   <!-- PENUTUP -->
+<section class="section">
+
+  <div class="frame-box text-center">
+    <p>
+      Suatu kebahagiaan & kehormatan bagi kami,<br>
+      apabila Bapak/Ibu/Saudara/i berkenan hadir<br>
+      dan memberikan do'a restu kepada kami<br>
+      Kami Yang Berbahagia,
+    </p>
+
+    <h3 class="font-transcity">Lutfi & Kuncoro</h3>
+
+    <a href="index.html" class="btn btn-light mt-3">
+      ← Kembali
+    </a>
+  </div>
+
+  <div class="credit text-center">
+    <p>
+      Designed with love by:<br>
+      Mbah Kayim Semut<br>
+      081225566441<br><br>
+      Music by:<br>
+      Yovie & Nuno - Janji Suci
+    </p>
+  </div>
+
+</section>
+  </div>
+  
+</div>
+
+<!-- SCRIPT -->
+<script src="assets/js/countdown.js"></script>
+<script src="assets/js/script.js"></script>
+
+</body>
+</html>

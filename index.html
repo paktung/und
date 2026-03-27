@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Undangan Pernikahan</title>
+
+  <link rel="icon" href="https://res.cloudinary.com/do3jvxebp/image/upload/v1770296394/logo-pspt_pdvdab.png">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/style.css">
+
+  <style>
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      position: relative;
+      padding: 20px;
+
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.8)),
+                  url('/assets/img/cover.jpg') center/cover no-repeat;
+    }
+
+    .hero-content {
+      z-index: 2;
+      max-width: 600px;
+      width: 100%;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      color: #d4af37;
+      margin: 10px 0;
+    }
+
+    .hero h4, .hero h5, .hero p {
+      color: #fff;
+      opacity: 0.9;
+    }
+
+    .btn-light {
+      border: 1px solid #d4af37;
+      color: #d4af37;
+      background: transparent;
+      padding: 10px 25px;
+      border-radius: 30px;
+      transition: 0.3s;
+    }
+
+    .btn-light:hover {
+      background: #d4af37;
+      color: #000;
+    }
+  </style>
+
+</head>
+<body>
+
+<section class="hero">
+
+  <div class="hero-content">
+  
+  <p class="mt-3">The Wedding Of</p>
+
+    <!-- ✅ MANUAL -->
+    <h1 class="nama">Lutfi & Kuncoro</h1>
+
+    <!-- dari JSON -->
+    <p id="tanggal">-</p><br/><br/>
+	
+    <h5>Kepada Yth<br/>Bapak/Ibu/Saudara/i :</h5>
+    <h3 id="namaTamu">Tamu Undangan</h3>
+
+    
+
+    <a href="/content.html" class="btn btn-light mt-3">
+      💌 Buka Undangan
+    </a>
+  </div>
+
+</section>
+
+<script>
+
+/* =====================
+   AMBIL NAMA TAMU DARI URL
+===================== */
+function getNamaTamu() {
+  const path = window.location.pathname;
+  const parts = path.split("/");
+
+  if (parts[1] === "kepada-yth" && parts[2]) {
+    return decodeURIComponent(parts[2].replace(/-/g, " "));
+  }
+
+  return "Tamu Undangan";
+}
+
+/* =====================
+   LOAD TANGGAL SAJA
+===================== */
+async function loadTanggal() {
+  try {
+    const res = await fetch("/data/data.json"); // 🔥 path benar
+    if (!res.ok) throw new Error("data.json tidak ditemukan");
+
+    const data = await res.json();
+
+    // hanya ambil tanggal
+    document.getElementById("tanggal").innerText =
+      data.event.hari + ", " + data.event.tanggal_text;
+
+  } catch (err) {
+    console.error("ERROR load tanggal:", err);
+  }
+}
+
+/* =====================
+   INIT
+===================== */
+document.addEventListener("DOMContentLoaded", () => {
+  document.getElementById("namaTamu").innerText = getNamaTamu();
+  loadTanggal();
+});
+
+</script>
+
+</body>
+</html>
